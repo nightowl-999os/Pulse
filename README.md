@@ -27,6 +27,6 @@ To run the project locally:
 
 https://github.com/nightowl-999os/Pulse
 
-## Developer
+## Developer 
 
-Built by the Pulse development team.
+Built and developed by **Rivux Labs**
