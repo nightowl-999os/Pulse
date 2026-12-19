@@ -1,0 +1,36 @@
+:root {
+  --bg: #14121F; --surface: #1E1B2E; --border: #332F4A; --text: #ECEAF6;
+  --dim: #A7A2C0; --accent: #7C8CFF; --snap: #FFC24B; --danger: #FF6B81;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root { --bg: #F7F6FC; --surface: #FFFFFF; --border: #E2DFF0; --text: #1B1830; --dim: #5D5875; --accent: #4A57D6; color-scheme: light; }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 17px; line-height: 1.65;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.wrap { max-width: 680px; margin: 0 auto; padding: 40px 22px 80px; }
+.brand { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); font-weight: 800; font-size: 28px; letter-spacing: -1.2px; }
+.brand::before { content: ''; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 25%, transparent); }
+h1 { font-size: clamp(30px, 6vw, 42px); line-height: 1.15; letter-spacing: -1px; margin: 36px 0 8px; font-weight: 800; }
+h2 { font-size: 21px; margin: 40px 0 8px; letter-spacing: -0.3px; }
+.updated { color: var(--dim); font-size: 15px; margin: 0 0 28px; }
+p, li { color: var(--text); }
+.dim { color: var(--dim); }
+ul { padding-left: 22px; }
+li { margin: 6px 0; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 20px 22px; margin: 20px 0; }
+.card h2 { margin-top: 0; }
+ol.steps { padding-left: 22px; }
+ol.steps li { margin: 10px 0; }
+.btn { display: inline-block; background: var(--accent); color: #0F0E1A; font-weight: 700; text-decoration: none; padding: 14px 22px; border-radius: 14px; }
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px; }
+.links a { background: var(--surface); border: 1px solid var(--border); padding: 12px 16px; border-radius: 14px; text-decoration: none; color: var(--text); font-weight: 600; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--dim); font-size: 15px; display: flex; flex-wrap: wrap; gap: 18px; }
+footer a { color: var(--dim); }

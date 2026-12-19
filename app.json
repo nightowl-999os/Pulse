@@ -1,0 +1,165 @@
+{
+  "expo": {
+    "name": "Pulse",
+    "slug": "pulse",
+    "version": "1.6.0",
+    "orientation": "portrait",
+    "icon": "./assets/pulse-icon.png",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0820",
+    "splash": {
+      "image": "./assets/pulse-splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0820"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.rvxgiii.pulse",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Pulse uses your microphone for voice notes and calls.",
+        "NSCameraUsageDescription": "Pulse uses your camera for snaps, moments and video calls."
+      },
+      "bitcode": false
+    },
+    "android": {
+      "package": "com.rvxgiii.pulse",
+      "versionCode": 16,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/pulse-adaptive-foreground.png",
+        "backgroundImage": "./assets/pulse-adaptive-background.png",
+        "backgroundColor": "#0B0820"
+      },
+      "softwareKeyboardLayoutMode": "resize",
+      "googleServicesFile": "./google-services.json",
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.CAMERA",
+        "android.permission.INTERNET",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.WAKE_LOCK",
+        "android.permission.BLUETOOTH"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/pulse-icon.png",
+      "name": "Pulse",
+      "shortName": "Pulse",
+      "themeColor": "#0B0820",
+      "backgroundColor": "#0B0820"
+    },
+    "plugins": [["expo-media-library", {"savePhotosPermission": "Pulse saves photos you choose to your gallery."}],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Pulse uses your photos so you can send pictures and videos.",
+          "cameraPermission": "Pulse uses your camera for snaps, moments and video calls.",
+          "microphonePermission": "Pulse uses your microphone for voice notes and calls."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/pulse-notification-icon.png",
+          "color": "#7B5CFF",
+          "sounds": [
+            "./assets/sounds/pulse_ringtone.wav"
+          ]
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Pulse uses your microphone for voice notes and calls."
+        }
+      ],
+      "expo-video",
+      "@livekit/react-native-expo-plugin",
+      [
+        "@config-plugins/react-native-webrtc",
+        {
+          "cameraPermission": "Pulse uses your camera for snaps, moments and video calls.",
+          "microphonePermission": "Pulse uses your microphone for voice notes and calls."
+        }
+      ],
+      [
+        "expo-alternate-app-icons",
+        [
+          {
+            "name": "Midnight",
+            "ios": "./assets/app-icons/midnight/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/midnight/foreground.png",
+              "backgroundColor": "#1A1440"
+            }
+          },
+          {
+            "name": "Sunset",
+            "ios": "./assets/app-icons/sunset/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/sunset/foreground.png",
+              "backgroundColor": "#FF6A55"
+            }
+          },
+          {
+            "name": "Ocean",
+            "ios": "./assets/app-icons/ocean/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/ocean/foreground.png",
+              "backgroundColor": "#0A7FE0"
+            }
+          },
+          {
+            "name": "Aurora",
+            "ios": "./assets/app-icons/aurora/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/aurora/foreground.png",
+              "backgroundColor": "#20C7B0"
+            }
+          },
+          {
+            "name": "Gold",
+            "ios": "./assets/app-icons/gold/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/gold/foreground.png",
+              "backgroundColor": "#D19A3C"
+            }
+          },
+          {
+            "name": "Blossom",
+            "ios": "./assets/app-icons/blossom/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/blossom/foreground.png",
+              "backgroundColor": "#F06FA2"
+            }
+          },
+          {
+            "name": "Neon",
+            "ios": "./assets/app-icons/neon/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/neon/foreground.png",
+              "backgroundColor": "#0B0B14"
+            }
+          },
+          {
+            "name": "Onyx",
+            "ios": "./assets/app-icons/onyx/icon.png",
+            "android": {
+              "foregroundImage": "./assets/app-icons/onyx/foreground.png",
+              "backgroundColor": "#1C1C20"
+            }
+          }
+        ]
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "709b0e68-94bf-40fe-b3be-b904e3ac1d7b"
+      }
+    },
+    "owner": "fasholajrs-team"
+  }
+}
